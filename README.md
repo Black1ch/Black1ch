@@ -9,7 +9,7 @@
 </h3>
 
 <h4 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Lato+Code&pause=800&color=8954F7&center=true&vCenter=true&width=500&lines=Unity+Developer;C%23+Programmer;C%2B%2B+Developer;Java+Developer;Game+Development;Software+Development" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Lato+Code&pause=800&color=8954F7&center=true&vCenter=true&width=600&lines=Unity+Developer;C%23+Programmer;C%2B%2B+Developer;C+Programmer;Java+Developer;Python+Programmer;Game+Development;Software+Development" alt="Typing SVG" />
 </h4>
 
 ---
@@ -21,7 +21,7 @@
 <p align="center">
   🎓 Computer Science student <br>
   🎮 Creating games and systems in Unity <br>
-  💻 Learning and improving in C#, C++ and Java <br>
+  💻 Learning and improving in C#, C++, C, Java and Python <br>
   🛠 Interested in Game Development, Software Engineering and Tools Development <br>
   ⚡ Building projects, learning by practice and improving step by step
 </p>
@@ -30,14 +30,14 @@
 
 <div align="center">
   <h3>🛠 Languages & Tools</h3>
-  <img src="https://skillicons.dev/icons?i=unity,cs,cpp,java,visualstudio,vscode,git,github" />
+  <img src="https://skillicons.dev/icons?i=unity,cs,cpp,c,java,python,pycharm,clion,rider,git,github" />
 </div>
 
 <p> </p>
 
 <div align="center">
   <h3>📚 Currently Learning</h3>
-  <img src="https://skillicons.dev/icons?i=cs,cpp,java,unity" />
+  <img src="https://skillicons.dev/icons?i=cs,cpp,c,java,python,unity" />
 </div>
 
 <p align="center">
@@ -54,9 +54,8 @@
 
 <p align="center">
   🕹 Unity game projects <br>
-  🎥 Camera systems and gameplay mechanics <br>
   🧩 Procedural generation experiments <br>
-  🔧 C#, C++ and Java learning projects
+  🔧 C#, C++, C, Java and Python learning projects
 </p>
 
 ---
