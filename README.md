@@ -37,7 +37,7 @@
 
 <div align="center">
   <h3>📚 Currently Learning</h3>
-  <img src="https://skillicons.dev/icons?i=cs,cpp,c,java,python,unity" />
+  <img src="https://skillicons.dev/icons?i=cs,cpp,java,unity" />
 </div>
 
 <p align="center">
