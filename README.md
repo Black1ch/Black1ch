@@ -66,10 +66,6 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Black1ch&show_icons=true&theme=tokyonight&hide_border=true" width="420" />
-</p>
-
-<p align="center">
   <img src="https://komarev.com/ghpvc/?username=Black1ch&label=Profile%20Views&color=8954F7&style=for-the-badge" alt="views" />
   <img src="https://img.shields.io/github/stars/Black1ch/Black1ch?style=for-the-badge&color=ffcc00" alt="stars" />
 </p>
