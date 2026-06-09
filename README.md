@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=8954F7&text=👋%20Hello%20There!&reversal=false&fontAlign=50&fontAlignY=50&fontColor=FFFFFF&section=header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=E63946&text=👋%20Hello%20There!&reversal=false&fontAlign=50&fontAlignY=50&fontColor=FFFFFF&section=header" />
 </p>
 
 <h1 align="center">Hi, I'm Black1ch</h1>
@@ -9,7 +9,7 @@
 </h3>
 
 <h4 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Lato+Code&pause=800&color=8954F7&center=true&vCenter=true&width=600&lines=Unity+Developer;C%23+Programmer;C%2B%2B+Developer;C+Programmer;Java+Developer;Python+Programmer;Game+Development;Software+Development" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Lato+Code&pause=800&color=E63946&center=true&vCenter=true&width=600&lines=Unity+Developer;C%23+Programmer;C%2B%2B+Developer;C+Programmer;Java+Developer;Python+Programmer;Game+Development;Software+Development" alt="Typing SVG" />
 </h4>
 
 ---
@@ -41,9 +41,9 @@
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/OOP-Object%20Oriented%20Programming-8954F7?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Game%20Development-Unity-000000?style=for-the-badge&logo=unity&logoColor=white" />
-  <img src="https://img.shields.io/badge/Data%20Structures-Learning-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OOP-Object%20Oriented%20Programming-E63946?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Game%20Development-Unity-111111?style=for-the-badge&logo=unity&logoColor=white" />
+  <img src="https://img.shields.io/badge/Data%20Structures-Learning-B5171E?style=for-the-badge" />
 </p>
 
 ---
@@ -61,13 +61,13 @@
 ---
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Black1ch&theme=tokyonight" width="420" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Black1ch&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" width="300" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Black1ch&theme=radical" width="420" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Black1ch&layout=compact&theme=radical&hide_border=true&langs_count=6" width="300" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Black1ch&label=Profile%20Views&color=8954F7&style=for-the-badge" alt="views" />
-  <img src="https://img.shields.io/github/stars/Black1ch/Black1ch?style=for-the-badge&color=ffcc00" alt="stars" />
+  <img src="https://komarev.com/ghpvc/?username=Black1ch&label=Profile%20Views&color=E63946&style=for-the-badge" alt="views" />
+  <img src="https://img.shields.io/github/stars/Black1ch/Black1ch?style=for-the-badge&color=B5171E" alt="stars" />
 </p>
 
 ---
@@ -77,5 +77,5 @@
 </h3>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=8954F7&reversal=false&fontAlign=50&fontColor=FFFFFF&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=E63946&reversal=false&fontAlign=50&fontColor=FFFFFF&section=footer" />
 </div>
